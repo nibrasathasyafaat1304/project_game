@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3 uid="uid://c01purw6oxy85"]
+
+[ext_resource type="Script" path="res://script/peti.gd" id="1_4ij1u"]
+[ext_resource type="Texture2D" uid="uid://hctwecwr7sxu" path="res://Untitled205_20260403133717.png" id="2_p17dj"]
+[ext_resource type="Texture2D" uid="uid://drdcc3s7atnhv" path="res://Untitled205_20260403134922.png" id="3_pkusm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bi74m"]
+size = Vector2(170, 104)
+
+[node name="peti" type="Area2D"]
+z_index = -1
+script = ExtResource("1_4ij1u")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -1)
+texture = ExtResource("2_p17dj")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+texture = ExtResource("3_pkusm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2, 25)
+shape = SubResource("RectangleShape2D_bi74m")
+
+[node name="Label" type="Label" parent="."]
+z_index = 2
+offset_left = -66.0
+offset_top = -84.0
+offset_right = 64.0
+offset_bottom = -61.0
+text = "Press A for Open"
